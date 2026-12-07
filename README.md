@@ -1,4 +1,4 @@
-# Project  – Computer Graphics Design
+# Project  – Computer Graphics Design 
 
 ## 1. Project Title
 
